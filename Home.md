@@ -1,1 +1,5 @@
-Welcome to the site_production_laravel wiki!
+# setup
+
+```
+$ chmod -R 777 storage
+```
