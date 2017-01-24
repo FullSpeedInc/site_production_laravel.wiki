@@ -15,4 +15,4 @@ $ vendor/bin/phing build
 2. syntaxCheckでステージングにあがっているphpファイルに構文エラーがないかチェック  
 実行ファイルは__syntaxCheck__
 
-3. phpunit実行
+(3. phpunit実行)
