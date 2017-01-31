@@ -12,7 +12,6 @@ $ vendor/bin/phing build
 
 1. php-cs-fixerでコードスタイルを合わせる
 
-2. syntaxCheckでステージングにあがっているphpファイルに構文エラーがないかチェック  
-実行ファイルは__syntaxCheck__
+2. PHP-Parallel-LintでsyntaxCheck
 
 (3. phpunit実行)
